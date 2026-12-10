@@ -1,4 +1,6 @@
 
+
+
 <!doctype html>
 <html lang="en" class="no-js">
   <head>
@@ -14,11 +16,21 @@
       
       
       
-        <link rel="next" href="migration/">
+        <link rel="describedby" href="./llms.txt">
+        
+          <link rel="alternate" type="text/markdown" href="./index.md">
+        
       
       
-      <link rel="icon" href="assets/images/favicon.png">
-      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.6.5">
+      
+        <link rel="next" href="./migration/">
+      
+      
+        
+      
+      
+      <link rel="icon" href="./assets/images/favicon.png">
+      <meta name="generator" content="zensical-0.1.6">
     
     
       
@@ -26,10 +38,16 @@
       
     
     
-      <link rel="stylesheet" href="assets/stylesheets/main.8608ea7d.min.css">
       
         
-        <link rel="stylesheet" href="assets/stylesheets/palette.06af60db.min.css">
+      
+      <link rel="stylesheet" href="./assets/stylesheets/classic/main.616b03a6.min.css">
+      
+        
+          
+        
+        <link rel="stylesheet" href="./assets/stylesheets/classic/palette.813d4b3f.min.css">
+      
       
       
 
@@ -43,18 +61,15 @@
         
         
         <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:300,300i,400,400i,700,700i%7CRoboto+Mono:400,400i,700,700i&display=fallback">
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:300,300i,400,400i,500,500i,700,700i%7CRoboto+Mono:400,400i,700,700i&amp;display=fallback">
         <style>:root{--md-text-font:"Roboto";--md-code-font:"Roboto Mono"}</style>
       
     
     
-      <link rel="stylesheet" href="assets/_mkdocstrings.css">
-    
-    <script>__md_scope=new URL(".",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    <script>__md_scope=new URL(".",location),__md_scope.pathname.endsWith("/")||(__md_scope=new URL(__md_scope.pathname+"/",location)),__md_hash=e=>[...e].reduce((e,t)=>(e<<5)-e+t.charCodeAt(0),0),__md_get=(e,t=localStorage,_=__md_scope)=>JSON.parse(t.getItem(_.pathname+"."+e)),__md_set=(e,t,_=localStorage,a=__md_scope)=>{try{_.setItem(a.pathname+"."+e,JSON.stringify(t))}catch(e){}},document.documentElement.setAttribute("data-platform",navigator.platform)</script>
     
       
 
-    
     
     
   </head>
@@ -72,41 +87,36 @@
     
     <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
     <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
-    <label class="md-overlay" for="__drawer"></label>
+    <label class="md-overlay" for="__drawer" aria-hidden="true"></label>
     <div data-md-component="skip">
-      
-        
-        <a href="#qccompute" class="md-skip">
-          Skip to content
-        </a>
-      
+      <a href="#__skip" class="md-skip">
+        Skip to content
+      </a>
     </div>
     <div data-md-component="announce">
       
-        <aside class="md-banner">
-          <div class="md-banner__inner md-grid md-typeset">
-            
-              <button class="md-banner__button md-icon" aria-label="Don't show this again">
-                
-                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
-              </button>
-            
-            Pre-release documentation for the next version (alpha). The stable docs are at the
-    <a href="https://qccompute.docs.afh.org/">site root</a>.
-          </div>
-          
-            <script>var el=document.querySelector("[data-md-component=announce]");if(el){var content=el.querySelector(".md-typeset");__md_hash(content.innerHTML)===__md_get("__announce")&&(el.hidden=!0)}</script>
-          
-        </aside>
-      
     </div>
+    
+      <div data-md-color-scheme="default" data-md-component="outdated" hidden>
+        
+          <aside class="md-banner md-banner--warning">
+            <div class="md-banner__inner md-grid md-typeset">
+              
+  These docs are for a version other than the latest release.
+  <a href="../."><strong>Go to the latest release's docs.</strong></a>
+
+            </div>
+            <script>var el=document.querySelector("[data-md-component=outdated]"),base=new URL(".",location),outdated=__md_get("__outdated",sessionStorage,base);!0===outdated&&el&&(el.hidden=!1)</script>
+          </aside>
+        
+      </div>
     
     
       
 
 <header class="md-header" data-md-component="header">
   <nav class="md-header__inner md-grid" aria-label="Header">
-    <a href="." title="qccompute" class="md-header__button md-logo" aria-label="qccompute" data-md-component="logo">
+    <a href="" title="qccompute" class="md-header__button md-logo" aria-label="qccompute" data-md-component="logo">
       
   
   <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
@@ -115,6 +125,7 @@
     <label class="md-header__button md-icon" for="__drawer">
       
       <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+      <span class="md-visually-hidden">Navigation</span>
     </label>
     <div class="md-header__title" data-md-component="header-title">
       <div class="md-header__ellipsis">
@@ -164,58 +175,33 @@
     
     
     
-      <label class="md-header__button md-icon" for="__search">
-        
-        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
-      </label>
-      <div class="md-search" data-md-component="search" role="dialog">
-  <label class="md-search__overlay" for="__search"></label>
-  <div class="md-search__inner" role="search">
-    <form class="md-search__form" name="search">
-      <input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
-      <label class="md-search__icon md-icon" for="__search">
-        
-        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
-        
-        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
-      </label>
-      <nav class="md-search__options" aria-label="Search">
-        
-        <button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+      
+      
+        <label class="md-header__button md-icon" for="__search">
           
-          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
-        </button>
-      </nav>
-      
-        <div class="md-search__suggest" data-md-component="search-suggest"></div>
-      
-    </form>
-    <div class="md-search__output">
-      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
-        <div class="md-search-result" data-md-component="search-result">
-          <div class="md-search-result__meta">
-            Initializing search
-          </div>
-          <ol class="md-search-result__list" role="presentation"></ol>
-        </div>
-      </div>
-    </div>
-  </div>
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+          <span class="md-visually-hidden">Search</span>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog" aria-label="Search">
+  <button type="button" class="md-search__button">
+    Search
+  </button>
 </div>
+      
     
-    
-      <div class="md-header__source">
+    <div class="md-header__source">
+      
         <a href="https://github.com/atomsforhumanity/qccompute" title="Go to repository" class="md-source" data-md-component="source">
   <div class="md-source__icon md-icon">
     
-    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 512"><!--! Font Awesome Free 6.7.2 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2024 Fonticons, Inc.--><path d="M186.1 328.7c0 20.9-10.9 55.1-36.7 55.1s-36.7-34.2-36.7-55.1 10.9-55.1 36.7-55.1 36.7 34.2 36.7 55.1M480 278.2c0 31.9-3.2 65.7-17.5 95-37.9 76.6-142.1 74.8-216.7 74.8-75.8 0-186.2 2.7-225.6-74.8-14.6-29-20.2-63.1-20.2-95 0-41.9 13.9-81.5 41.5-113.6-5.2-15.8-7.7-32.4-7.7-48.8 0-21.5 4.9-32.3 14.6-51.8 45.3 0 74.3 9 108.8 36 29-6.9 58.8-10 88.7-10 27 0 54.2 2.9 80.4 9.2 34-26.7 63-35.2 107.8-35.2 9.8 19.5 14.6 30.3 14.6 51.8 0 16.4-2.6 32.7-7.7 48.2 27.5 32.4 39 72.3 39 114.2m-64.3 50.5c0-43.9-26.7-82.6-73.5-82.6-18.9 0-37 3.4-56 6-14.9 2.3-29.8 3.2-45.1 3.2-15.2 0-30.1-.9-45.1-3.2-18.7-2.6-37-6-56-6-46.8 0-73.5 38.7-73.5 82.6 0 87.8 80.4 101.3 150.4 101.3h48.2c70.3 0 150.6-13.4 150.6-101.3m-82.6-55.1c-25.8 0-36.7 34.2-36.7 55.1s10.9 55.1 36.7 55.1 36.7-34.2 36.7-55.1-10.9-55.1-36.7-55.1"/></svg>
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 7.3.1 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2026 Fonticons, Inc.--><path fill="currentColor" d="M202.1 328.7c0 20.9-10.9 55.1-36.7 55.1s-36.7-34.2-36.7-55.1 10.9-55.1 36.7-55.1 36.7 34.2 36.7 55.1M496 278.2c0 31.9-3.2 65.7-17.5 95-37.9 76.6-142.1 74.8-216.7 74.8-75.8 0-186.2 2.7-225.6-74.8-14.6-29-20.2-63.1-20.2-95 0-41.9 13.9-81.5 41.5-113.6-5.2-15.8-7.7-32.4-7.7-48.8 0-21.5 4.9-32.3 14.6-51.8 45.3 0 74.3 9 108.8 36 29-6.9 58.8-10 88.7-10 27 0 54.2 2.9 80.4 9.2 34-26.7 63-35.2 107.8-35.2 9.8 19.5 14.6 30.3 14.6 51.8 0 16.4-2.6 32.7-7.7 48.2 27.5 32.4 39 72.3 39 114.2m-64.3 50.5c0-43.9-26.7-82.6-73.5-82.6-18.9 0-37 3.4-56 6-14.9 2.3-29.8 3.2-45.1 3.2-15.2 0-30.1-.9-45.1-3.2-18.7-2.6-37-6-56-6-46.8 0-73.5 38.7-73.5 82.6 0 87.8 80.4 101.3 150.4 101.3h48.2c70.3 0 150.6-13.4 150.6-101.3m-82.6-55.1c-25.8 0-36.7 34.2-36.7 55.1s10.9 55.1 36.7 55.1 36.7-34.2 36.7-55.1-10.9-55.1-36.7-55.1"/></svg>
   </div>
   <div class="md-source__repository">
     GitHub
   </div>
 </a>
-      </div>
-    
+      
+    </div>
   </nav>
   
 </header>
@@ -233,13 +219,17 @@
         
   
   
+  
     
   
   
+    
+      
+    
     
     
       <li class="md-tabs__item md-tabs__item--active">
-        <a href="." class="md-tabs__link">
+        <a href="" class="md-tabs__link">
           
   
   Getting Started
@@ -254,10 +244,14 @@
   
   
   
+  
+    
+      
+    
     
     
       <li class="md-tabs__item">
-        <a href="programs/overview/" class="md-tabs__link">
+        <a href="./programs/overview/" class="md-tabs__link">
           
   
   Programs
@@ -272,10 +266,14 @@
   
   
   
+  
+    
+      
+    
     
     
       <li class="md-tabs__item">
-        <a href="examples/overview/" class="md-tabs__link">
+        <a href="./examples/overview/" class="md-tabs__link">
           
   
   Examples
@@ -290,11 +288,10 @@
   
   
   
+  
     <li class="md-tabs__item">
       <a href="https://github.com/atomsforhumanity/qccompute/blob/master/CHANGELOG.md" class="md-tabs__link">
         
-  
-    
   
   Changelog
 
@@ -325,7 +322,7 @@
 
 <nav class="md-nav md-nav--primary md-nav--lifted" aria-label="Navigation" data-md-level="0">
   <label class="md-nav__title" for="__drawer">
-    <a href="." title="qccompute" class="md-nav__button md-logo" aria-label="qccompute" data-md-component="logo">
+    <a href="" title="qccompute" class="md-nav__button md-logo" aria-label="qccompute" data-md-component="logo">
       
   
   <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
@@ -338,7 +335,7 @@
       <a href="https://github.com/atomsforhumanity/qccompute" title="Go to repository" class="md-source" data-md-component="source">
   <div class="md-source__icon md-icon">
     
-    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 512"><!--! Font Awesome Free 6.7.2 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2024 Fonticons, Inc.--><path d="M186.1 328.7c0 20.9-10.9 55.1-36.7 55.1s-36.7-34.2-36.7-55.1 10.9-55.1 36.7-55.1 36.7 34.2 36.7 55.1M480 278.2c0 31.9-3.2 65.7-17.5 95-37.9 76.6-142.1 74.8-216.7 74.8-75.8 0-186.2 2.7-225.6-74.8-14.6-29-20.2-63.1-20.2-95 0-41.9 13.9-81.5 41.5-113.6-5.2-15.8-7.7-32.4-7.7-48.8 0-21.5 4.9-32.3 14.6-51.8 45.3 0 74.3 9 108.8 36 29-6.9 58.8-10 88.7-10 27 0 54.2 2.9 80.4 9.2 34-26.7 63-35.2 107.8-35.2 9.8 19.5 14.6 30.3 14.6 51.8 0 16.4-2.6 32.7-7.7 48.2 27.5 32.4 39 72.3 39 114.2m-64.3 50.5c0-43.9-26.7-82.6-73.5-82.6-18.9 0-37 3.4-56 6-14.9 2.3-29.8 3.2-45.1 3.2-15.2 0-30.1-.9-45.1-3.2-18.7-2.6-37-6-56-6-46.8 0-73.5 38.7-73.5 82.6 0 87.8 80.4 101.3 150.4 101.3h48.2c70.3 0 150.6-13.4 150.6-101.3m-82.6-55.1c-25.8 0-36.7 34.2-36.7 55.1s10.9 55.1 36.7 55.1 36.7-34.2 36.7-55.1-10.9-55.1-36.7-55.1"/></svg>
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 7.3.1 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2026 Fonticons, Inc.--><path fill="currentColor" d="M202.1 328.7c0 20.9-10.9 55.1-36.7 55.1s-36.7-34.2-36.7-55.1 10.9-55.1 36.7-55.1 36.7 34.2 36.7 55.1M496 278.2c0 31.9-3.2 65.7-17.5 95-37.9 76.6-142.1 74.8-216.7 74.8-75.8 0-186.2 2.7-225.6-74.8-14.6-29-20.2-63.1-20.2-95 0-41.9 13.9-81.5 41.5-113.6-5.2-15.8-7.7-32.4-7.7-48.8 0-21.5 4.9-32.3 14.6-51.8 45.3 0 74.3 9 108.8 36 29-6.9 58.8-10 88.7-10 27 0 54.2 2.9 80.4 9.2 34-26.7 63-35.2 107.8-35.2 9.8 19.5 14.6 30.3 14.6 51.8 0 16.4-2.6 32.7-7.7 48.2 27.5 32.4 39 72.3 39 114.2m-64.3 50.5c0-43.9-26.7-82.6-73.5-82.6-18.9 0-37 3.4-56 6-14.9 2.3-29.8 3.2-45.1 3.2-15.2 0-30.1-.9-45.1-3.2-18.7-2.6-37-6-56-6-46.8 0-73.5 38.7-73.5 82.6 0 87.8 80.4 101.3 150.4 101.3h48.2c70.3 0 150.6-13.4 150.6-101.3m-82.6-55.1c-25.8 0-36.7 34.2-36.7 55.1s10.9 55.1 36.7 55.1 36.7-34.2 36.7-55.1-10.9-55.1-36.7-55.1"/></svg>
   </div>
   <div class="md-source__repository">
     GitHub
@@ -356,6 +353,7 @@
   
   
   
+    
     
     
     
@@ -378,24 +376,33 @@
           <label class="md-nav__link" for="__nav_1" id="__nav_1_label" tabindex="">
             
   
+  
   <span class="md-ellipsis">
-    Getting Started
+    
+  
+  Getting Started
+
     
   </span>
+  
   
 
             <span class="md-nav__icon md-icon"></span>
           </label>
         
-        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_1_label" aria-expanded="true">
-          <label class="md-nav__title" for="__nav_1">
-            <span class="md-nav__icon md-icon"></span>
-            Getting Started
-          </label>
-          <ul class="md-nav__list" data-md-scrollfix>
-            
+        
+          <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_1_label" aria-expanded="true">
+            <label class="md-nav__title" for="__nav_1">
+              <span class="md-nav__icon md-icon"></span>
+              
+  
+  Getting Started
+
+            </label>
+            <ul class="md-nav__list" data-md-scrollfix>
               
                 
+                  
   
   
     
@@ -404,7 +411,9 @@
   
     <li class="md-nav__item md-nav__item--active">
       
-      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+        <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
       
       
         
@@ -413,27 +422,38 @@
         <label class="md-nav__link md-nav__link--active" for="__toc">
           
   
+  
   <span class="md-ellipsis">
-    Welcome to QCCompute
+    
+  
+  Welcome to QCCompute
+
     
   </span>
+  
   
 
           <span class="md-nav__icon md-icon"></span>
         </label>
       
-      <a href="." class="md-nav__link md-nav__link--active">
+      <a href="" class="md-nav__link md-nav__link--active">
         
   
+  
   <span class="md-ellipsis">
-    Welcome to QCCompute
+    
+  
+  Welcome to QCCompute
+
     
   </span>
+  
   
 
       </a>
       
         
+
 
   
 
@@ -453,7 +473,9 @@
         <li class="md-nav__item">
   <a href="#one-calculation" class="md-nav__link">
     <span class="md-ellipsis">
-      One calculation
+      <span class="md-typeset">
+        One calculation
+      </span>
     </span>
   </a>
   
@@ -462,7 +484,9 @@
         <li class="md-nav__item">
   <a href="#failures-raise" class="md-nav__link">
     <span class="md-ellipsis">
-      Failures raise
+      <span class="md-typeset">
+        Failures raise
+      </span>
     </span>
   </a>
   
@@ -471,7 +495,9 @@
         <li class="md-nav__item">
   <a href="#many-calculations" class="md-nav__link">
     <span class="md-ellipsis">
-      Many calculations
+      <span class="md-typeset">
+        Many calculations
+      </span>
     </span>
   </a>
   
@@ -480,7 +506,9 @@
         <li class="md-nav__item">
   <a href="#sessions-one-molecule-at-many-geometries" class="md-nav__link">
     <span class="md-ellipsis">
-      Sessions: one molecule at many geometries
+      <span class="md-typeset">
+        Sessions: one molecule at many geometries
+      </span>
     </span>
   </a>
   
@@ -489,7 +517,9 @@
         <li class="md-nav__item">
   <a href="#a-share-of-the-machine-the-runner" class="md-nav__link">
     <span class="md-ellipsis">
-      A share of the machine: the Runner
+      <span class="md-typeset">
+        A share of the machine: the Runner
+      </span>
     </span>
   </a>
   
@@ -498,7 +528,9 @@
         <li class="md-nav__item">
   <a href="#a-calculation-store" class="md-nav__link">
     <span class="md-ellipsis">
-      A calculation store
+      <span class="md-typeset">
+        A calculation store
+      </span>
     </span>
   </a>
   
@@ -507,7 +539,9 @@
         <li class="md-nav__item">
   <a href="#one-calculation-at-a-time-as-futures" class="md-nav__link">
     <span class="md-ellipsis">
-      One calculation at a time, as futures
+      <span class="md-typeset">
+        One calculation at a time, as futures
+      </span>
     </span>
   </a>
   
@@ -516,7 +550,9 @@
         <li class="md-nav__item">
   <a href="#progress" class="md-nav__link">
     <span class="md-ellipsis">
-      Progress
+      <span class="md-typeset">
+        Progress
+      </span>
     </span>
   </a>
   
@@ -525,7 +561,9 @@
         <li class="md-nav__item">
   <a href="#programs" class="md-nav__link">
     <span class="md-ellipsis">
-      Programs
+      <span class="md-typeset">
+        Programs
+      </span>
     </span>
   </a>
   
@@ -534,7 +572,9 @@
         <li class="md-nav__item">
   <a href="#external-programs" class="md-nav__link">
     <span class="md-ellipsis">
-      External programs
+      <span class="md-typeset">
+        External programs
+      </span>
     </span>
   </a>
   
@@ -543,7 +583,9 @@
         <li class="md-nav__item">
   <a href="#workers" class="md-nav__link">
     <span class="md-ellipsis">
-      Workers
+      <span class="md-typeset">
+        Workers
+      </span>
     </span>
   </a>
   
@@ -556,54 +598,65 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
   
     <li class="md-nav__item">
-      <a href="migration/" class="md-nav__link">
+      <a href="./migration/" class="md-nav__link">
         
   
+  
   <span class="md-ellipsis">
-    Migrating from 0.22
+    
+  
+  Migrating from 0.22
+
     
   </span>
+  
   
 
       </a>
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
   
     <li class="md-nav__item">
-      <a href="threads/" class="md-nav__link">
+      <a href="./threads/" class="md-nav__link">
         
   
+  
   <span class="md-ellipsis">
-    Threads
+    
+  
+  Threads
+
     
   </span>
+  
   
 
       </a>
     </li>
   
 
+                
               
-            
-          </ul>
-        </nav>
+            </ul>
+          </nav>
+        
       
     </li>
   
@@ -615,6 +668,7 @@
   
   
   
+    
     
     
     
@@ -634,134 +688,169 @@
           <label class="md-nav__link" for="__nav_2" id="__nav_2_label" tabindex="0">
             
   
+  
   <span class="md-ellipsis">
-    Programs
+    
+  
+  Programs
+
     
   </span>
+  
   
 
             <span class="md-nav__icon md-icon"></span>
           </label>
         
-        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_2_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_2">
-            <span class="md-nav__icon md-icon"></span>
-            Programs
-          </label>
-          <ul class="md-nav__list" data-md-scrollfix>
-            
+        
+          <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_2_label" aria-expanded="false">
+            <label class="md-nav__title" for="__nav_2">
+              <span class="md-nav__icon md-icon"></span>
+              
+  
+  Programs
+
+            </label>
+            <ul class="md-nav__list" data-md-scrollfix>
               
                 
+                  
   
   
   
   
     <li class="md-nav__item">
-      <a href="programs/overview/" class="md-nav__link">
+      <a href="./programs/overview/" class="md-nav__link">
         
   
+  
   <span class="md-ellipsis">
-    Overview
+    
+  
+  Overview
+
     
   </span>
+  
   
 
       </a>
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
   
     <li class="md-nav__item">
-      <a href="api/program/" class="md-nav__link">
+      <a href="./api/program/" class="md-nav__link">
         
   
+  
   <span class="md-ellipsis">
-    Programs and sessions (API)
+    
+  
+  Programs and sessions (API)
+
     
   </span>
+  
   
 
       </a>
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
   
     <li class="md-nav__item">
-      <a href="api/runner/" class="md-nav__link">
+      <a href="./api/runner/" class="md-nav__link">
         
   
+  
   <span class="md-ellipsis">
-    Running (API)
+    
+  
+  Running (API)
+
     
   </span>
+  
   
 
       </a>
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
   
     <li class="md-nav__item">
-      <a href="design/program-interface/" class="md-nav__link">
+      <a href="./design/program-interface/" class="md-nav__link">
         
   
+  
   <span class="md-ellipsis">
-    The program interface (design)
+    
+  
+  The program interface (design)
+
     
   </span>
+  
   
 
       </a>
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
   
     <li class="md-nav__item">
-      <a href="https://qccodec.docs.afh.org/programs/" class="md-nav__link">
+      <a href="https://qccodec.docs.afh.org/latest/programs/" class="md-nav__link">
         
   
+  
   <span class="md-ellipsis">
-    Program pages and examples
+    
+  
+  Program pages and examples
+
     
   </span>
+  
   
 
       </a>
     </li>
   
 
+                
               
-            
-          </ul>
-        </nav>
+            </ul>
+          </nav>
+        
       
     </li>
   
@@ -773,6 +862,7 @@
   
   
   
+    
     
     
     
@@ -792,156 +882,196 @@
           <label class="md-nav__link" for="__nav_3" id="__nav_3_label" tabindex="0">
             
   
+  
   <span class="md-ellipsis">
-    Examples
+    
+  
+  Examples
+
     
   </span>
+  
   
 
             <span class="md-nav__icon md-icon"></span>
           </label>
         
-        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_3_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_3">
-            <span class="md-nav__icon md-icon"></span>
-            Examples
-          </label>
-          <ul class="md-nav__list" data-md-scrollfix>
-            
+        
+          <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_3_label" aria-expanded="false">
+            <label class="md-nav__title" for="__nav_3">
+              <span class="md-nav__icon md-icon"></span>
+              
+  
+  Examples
+
+            </label>
+            <ul class="md-nav__list" data-md-scrollfix>
               
                 
+                  
   
   
   
   
     <li class="md-nav__item">
-      <a href="examples/overview/" class="md-nav__link">
+      <a href="./examples/overview/" class="md-nav__link">
         
   
+  
   <span class="md-ellipsis">
-    Overview
+    
+  
+  Overview
+
     
   </span>
+  
   
 
       </a>
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
   
     <li class="md-nav__item">
-      <a href="examples/file_input/" class="md-nav__link">
+      <a href="./examples/file_input/" class="md-nav__link">
         
   
+  
   <span class="md-ellipsis">
-    File Input
+    
+  
+  File Input
+
     
   </span>
+  
   
 
       </a>
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
   
     <li class="md-nav__item">
-      <a href="examples/many_calculations/" class="md-nav__link">
+      <a href="./examples/many_calculations/" class="md-nav__link">
         
   
+  
   <span class="md-ellipsis">
-    Many calculations at once
+    
+  
+  Many calculations at once
+
     
   </span>
+  
   
 
       </a>
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
   
     <li class="md-nav__item">
-      <a href="examples/dynamic_workflows/" class="md-nav__link">
+      <a href="./examples/dynamic_workflows/" class="md-nav__link">
         
   
+  
   <span class="md-ellipsis">
-    Dynamic workflows: futures
+    
+  
+  Dynamic workflows: futures
+
     
   </span>
+  
   
 
       </a>
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
   
     <li class="md-nav__item">
-      <a href="examples/sessions/" class="md-nav__link">
+      <a href="./examples/sessions/" class="md-nav__link">
         
   
+  
   <span class="md-ellipsis">
-    Sessions, lineages and seeds
+    
+  
+  Sessions, lineages and seeds
+
     
   </span>
+  
   
 
       </a>
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
   
     <li class="md-nav__item">
-      <a href="examples/function_program/" class="md-nav__link">
+      <a href="./examples/function_program/" class="md-nav__link">
         
   
+  
   <span class="md-ellipsis">
-    A program from functions
+    
+  
+  A program from functions
+
     
   </span>
+  
   
 
       </a>
     </li>
   
 
+                
               
-            
-          </ul>
-        </nav>
+            </ul>
+          </nav>
+        
       
     </li>
   
@@ -957,10 +1087,15 @@
       <a href="https://github.com/atomsforhumanity/qccompute/blob/master/CHANGELOG.md" class="md-nav__link">
         
   
+  
   <span class="md-ellipsis">
-    Changelog
+    
+  
+  Changelog
+
     
   </span>
+  
   
 
       </a>
@@ -978,8 +1113,10 @@
               
               <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
                 <div class="md-sidebar__scrollwrap">
+                  
                   <div class="md-sidebar__inner">
                     
+
 
   
 
@@ -999,7 +1136,9 @@
         <li class="md-nav__item">
   <a href="#one-calculation" class="md-nav__link">
     <span class="md-ellipsis">
-      One calculation
+      <span class="md-typeset">
+        One calculation
+      </span>
     </span>
   </a>
   
@@ -1008,7 +1147,9 @@
         <li class="md-nav__item">
   <a href="#failures-raise" class="md-nav__link">
     <span class="md-ellipsis">
-      Failures raise
+      <span class="md-typeset">
+        Failures raise
+      </span>
     </span>
   </a>
   
@@ -1017,7 +1158,9 @@
         <li class="md-nav__item">
   <a href="#many-calculations" class="md-nav__link">
     <span class="md-ellipsis">
-      Many calculations
+      <span class="md-typeset">
+        Many calculations
+      </span>
     </span>
   </a>
   
@@ -1026,7 +1169,9 @@
         <li class="md-nav__item">
   <a href="#sessions-one-molecule-at-many-geometries" class="md-nav__link">
     <span class="md-ellipsis">
-      Sessions: one molecule at many geometries
+      <span class="md-typeset">
+        Sessions: one molecule at many geometries
+      </span>
     </span>
   </a>
   
@@ -1035,7 +1180,9 @@
         <li class="md-nav__item">
   <a href="#a-share-of-the-machine-the-runner" class="md-nav__link">
     <span class="md-ellipsis">
-      A share of the machine: the Runner
+      <span class="md-typeset">
+        A share of the machine: the Runner
+      </span>
     </span>
   </a>
   
@@ -1044,7 +1191,9 @@
         <li class="md-nav__item">
   <a href="#a-calculation-store" class="md-nav__link">
     <span class="md-ellipsis">
-      A calculation store
+      <span class="md-typeset">
+        A calculation store
+      </span>
     </span>
   </a>
   
@@ -1053,7 +1202,9 @@
         <li class="md-nav__item">
   <a href="#one-calculation-at-a-time-as-futures" class="md-nav__link">
     <span class="md-ellipsis">
-      One calculation at a time, as futures
+      <span class="md-typeset">
+        One calculation at a time, as futures
+      </span>
     </span>
   </a>
   
@@ -1062,7 +1213,9 @@
         <li class="md-nav__item">
   <a href="#progress" class="md-nav__link">
     <span class="md-ellipsis">
-      Progress
+      <span class="md-typeset">
+        Progress
+      </span>
     </span>
   </a>
   
@@ -1071,7 +1224,9 @@
         <li class="md-nav__item">
   <a href="#programs" class="md-nav__link">
     <span class="md-ellipsis">
-      Programs
+      <span class="md-typeset">
+        Programs
+      </span>
     </span>
   </a>
   
@@ -1080,7 +1235,9 @@
         <li class="md-nav__item">
   <a href="#external-programs" class="md-nav__link">
     <span class="md-ellipsis">
-      External programs
+      <span class="md-typeset">
+        External programs
+      </span>
     </span>
   </a>
   
@@ -1089,7 +1246,9 @@
         <li class="md-nav__item">
   <a href="#workers" class="md-nav__link">
     <span class="md-ellipsis">
-      Workers
+      <span class="md-typeset">
+        Workers
+      </span>
     </span>
   </a>
   
@@ -1105,10 +1264,17 @@
           
           
             <div class="md-content" data-md-component="content">
+              
+                
+
+
+
+
+              
               <article class="md-content__inner md-typeset">
+                <a id="__skip" tabindex="-1"></a>
                 
                   
-
 
   
   
@@ -1118,7 +1284,7 @@
 <p>qccompute runs programs on <a href="https://qcdata.docs.afh.org/">qcdata</a> inputs. Every program
 runs the same way, whether it implements qccompute's protocol in Python or is an
 external program that <a href="https://qccodec.docs.afh.org/">qccodec</a> brings in:</p>
-<div class="language-sh highlight"><pre><span></span><code>python<span class="w"> </span>-m<span class="w"> </span>pip<span class="w"> </span>install<span class="w"> </span><span class="s2">&quot;qccompute[qccodec]&quot;</span><span class="w"> </span>qcstore
+<div class="language-sh highlight"><pre><span></span><code>python<span class="w"> </span>-m<span class="w"> </span>pip<span class="w"> </span>install<span class="w"> </span><span class="s2">"qccompute[qccodec]"</span><span class="w"> </span>qcstore
 </code></pre></div>
 <p><code>qccompute</code> alone is the runner, for programs that implement its protocol
 (<code>pip install qccompute</code>); the <code>qccodec</code> extra adds external programs (xtb, ORCA, Psi4,
@@ -1128,11 +1294,11 @@ external program that <a href="https://qccodec.docs.afh.org/">qccodec</a> brings
 <span class="kn">from</span><span class="w"> </span><span class="nn">qcdata</span><span class="w"> </span><span class="kn">import</span> <span class="n">CalcType</span><span class="p">,</span> <span class="n">Model</span><span class="p">,</span> <span class="n">ProgramInput</span><span class="p">,</span> <span class="n">Structure</span>
 
 <span class="n">water</span> <span class="o">=</span> <span class="n">Structure</span><span class="p">(</span>
-    <span class="n">symbols</span><span class="o">=</span><span class="p">[</span><span class="s2">&quot;O&quot;</span><span class="p">,</span> <span class="s2">&quot;H&quot;</span><span class="p">,</span> <span class="s2">&quot;H&quot;</span><span class="p">],</span>
+    <span class="n">symbols</span><span class="o">=</span><span class="p">[</span><span class="s2">"O"</span><span class="p">,</span> <span class="s2">"H"</span><span class="p">,</span> <span class="s2">"H"</span><span class="p">],</span>
     <span class="n">geometry</span><span class="o">=</span><span class="p">[[</span><span class="mf">0.0</span><span class="p">,</span> <span class="mf">0.0</span><span class="p">,</span> <span class="mf">0.0</span><span class="p">],</span> <span class="p">[</span><span class="mf">0.524</span><span class="p">,</span> <span class="mf">1.687</span><span class="p">,</span> <span class="mf">0.48</span><span class="p">],</span> <span class="p">[</span><span class="mf">1.146</span><span class="p">,</span> <span class="o">-</span><span class="mf">0.45</span><span class="p">,</span> <span class="o">-</span><span class="mf">1.354</span><span class="p">]],</span>  <span class="c1"># bohr</span>
 <span class="p">)</span>
 <span class="n">inp</span> <span class="o">=</span> <span class="n">ProgramInput</span><span class="p">(</span>
-    <span class="n">program</span><span class="o">=</span><span class="s2">&quot;xtb&quot;</span><span class="p">,</span> <span class="n">calctype</span><span class="o">=</span><span class="n">CalcType</span><span class="o">.</span><span class="n">gradient</span><span class="p">,</span> <span class="n">structure</span><span class="o">=</span><span class="n">water</span><span class="p">,</span> <span class="n">model</span><span class="o">=</span><span class="n">Model</span><span class="p">(</span><span class="n">method</span><span class="o">=</span><span class="s2">&quot;gfn2&quot;</span><span class="p">)</span>
+    <span class="n">program</span><span class="o">=</span><span class="s2">"xtb"</span><span class="p">,</span> <span class="n">calctype</span><span class="o">=</span><span class="n">CalcType</span><span class="o">.</span><span class="n">gradient</span><span class="p">,</span> <span class="n">structure</span><span class="o">=</span><span class="n">water</span><span class="p">,</span> <span class="n">model</span><span class="o">=</span><span class="n">Model</span><span class="p">(</span><span class="n">method</span><span class="o">=</span><span class="s2">"gfn2"</span><span class="p">)</span>
 <span class="p">)</span>
 <span class="n">out</span> <span class="o">=</span> <span class="n">qccompute</span><span class="o">.</span><span class="n">compute</span><span class="p">(</span><span class="n">inp</span><span class="p">)</span>
 <span class="nb">print</span><span class="p">(</span><span class="n">out</span><span class="o">.</span><span class="n">results</span><span class="o">.</span><span class="n">energy</span><span class="p">,</span> <span class="n">out</span><span class="o">.</span><span class="n">results</span><span class="o">.</span><span class="n">gradient</span><span class="p">)</span>
@@ -1185,9 +1351,9 @@ programs, methods and calculation types:</p>
 geometries. A session pins the program, model, keywords, atoms, charge and multiplicity,
 and lets a program keep what speeds the next step (orbitals for a warm start):</p>
 <div class="language-python highlight"><pre><span></span><code><span class="k">with</span> <span class="n">qccompute</span><span class="o">.</span><span class="n">session</span><span class="p">(</span><span class="n">inp</span><span class="p">)</span> <span class="k">as</span> <span class="n">s</span><span class="p">:</span>
-    <span class="n">frame</span> <span class="o">=</span> <span class="n">s</span><span class="o">.</span><span class="n">compute</span><span class="p">()</span>                       <span class="c1"># the input&#39;s own geometry and calctype</span>
+    <span class="n">frame</span> <span class="o">=</span> <span class="n">s</span><span class="o">.</span><span class="n">compute</span><span class="p">()</span>                       <span class="c1"># the input's own geometry and calctype</span>
     <span class="n">frame</span> <span class="o">=</span> <span class="n">s</span><span class="o">.</span><span class="n">compute</span><span class="p">(</span><span class="n">new_positions</span><span class="p">)</span>          <span class="c1"># warm-started from the last success</span>
-    <span class="n">hessian</span> <span class="o">=</span> <span class="n">s</span><span class="o">.</span><span class="n">compute</span><span class="p">(</span><span class="n">new_positions</span><span class="p">,</span> <span class="s2">&quot;hessian&quot;</span><span class="p">)</span>
+    <span class="n">hessian</span> <span class="o">=</span> <span class="n">s</span><span class="o">.</span><span class="n">compute</span><span class="p">(</span><span class="n">new_positions</span><span class="p">,</span> <span class="s2">"hessian"</span><span class="p">)</span>
 </code></pre></div>
 <p>Only a program with sessions of its own (<code>capabilities().sessions</code>) warm-starts: you get
 its own session, behind a thin wrapper that counts each request's threads, so the numbers
@@ -1206,7 +1372,7 @@ starts one from another, and <code>commit=False</code> reads a history without m
 core this process may use (its CPU affinity and cgroup quota, or <code>OMP_NUM_THREADS</code> if
 set) and every visible GPU. It is made on first use and cannot be reconfigured.</p>
 <p>A <code>Runner</code> of your own takes a share:</p>
-<div class="language-python highlight"><pre><span></span><code><span class="k">with</span> <span class="n">qccompute</span><span class="o">.</span><span class="n">Runner</span><span class="p">(</span><span class="n">threads</span><span class="o">=</span><span class="mi">16</span><span class="p">,</span> <span class="n">gpus</span><span class="o">=</span><span class="p">[</span><span class="s2">&quot;0&quot;</span><span class="p">],</span> <span class="n">isolation</span><span class="o">=</span><span class="s2">&quot;process&quot;</span><span class="p">)</span> <span class="k">as</span> <span class="n">runner</span><span class="p">:</span>
+<div class="language-python highlight"><pre><span></span><code><span class="k">with</span> <span class="n">qccompute</span><span class="o">.</span><span class="n">Runner</span><span class="p">(</span><span class="n">threads</span><span class="o">=</span><span class="mi">16</span><span class="p">,</span> <span class="n">gpus</span><span class="o">=</span><span class="p">[</span><span class="s2">"0"</span><span class="p">],</span> <span class="n">isolation</span><span class="o">=</span><span class="s2">"process"</span><span class="p">)</span> <span class="k">as</span> <span class="n">runner</span><span class="p">:</span>
     <span class="n">outputs</span> <span class="o">=</span> <span class="n">runner</span><span class="o">.</span><span class="n">compute</span><span class="p">(</span><span class="n">inputs</span><span class="p">,</span> <span class="n">timeout</span><span class="o">=</span><span class="mi">3600</span><span class="p">)</span>
 </code></pre></div>
 <ul>
@@ -1229,7 +1395,7 @@ set) and every visible GPU. It is made on first use and cannot be reconfigured.<
 (a storage scheme picked from the memory granted), and the program records each one in
 <code>output.resolved</code>.</p>
 <h2 id="a-calculation-store">A calculation store<a class="headerlink" href="#a-calculation-store" title="Permanent link">&para;</a></h2>
-<div class="language-python highlight"><pre><span></span><code><span class="n">outputs</span> <span class="o">=</span> <span class="n">qccompute</span><span class="o">.</span><span class="n">compute</span><span class="p">(</span><span class="n">inputs</span><span class="p">,</span> <span class="n">store</span><span class="o">=</span><span class="n">store</span><span class="p">,</span> <span class="n">tags</span><span class="o">=</span><span class="p">[</span><span class="s2">&quot;screen-1&quot;</span><span class="p">],</span> <span class="n">meta</span><span class="o">=</span><span class="p">{</span><span class="s2">&quot;by&quot;</span><span class="p">:</span> <span class="s2">&quot;me&quot;</span><span class="p">})</span>
+<div class="language-python highlight"><pre><span></span><code><span class="n">outputs</span> <span class="o">=</span> <span class="n">qccompute</span><span class="o">.</span><span class="n">compute</span><span class="p">(</span><span class="n">inputs</span><span class="p">,</span> <span class="n">store</span><span class="o">=</span><span class="n">store</span><span class="p">,</span> <span class="n">tags</span><span class="o">=</span><span class="p">[</span><span class="s2">"screen-1"</span><span class="p">],</span> <span class="n">meta</span><span class="o">=</span><span class="p">{</span><span class="s2">"by"</span><span class="p">:</span> <span class="s2">"me"</span><span class="p">})</span>
 </code></pre></div>
 <p>With a store, every input is looked up first and only misses run; every run is stored.
 A store files runs by the calculation's key (the input as given,
@@ -1263,8 +1429,8 @@ runs them side by side in worker processes.</p>
 <h2 id="progress">Progress<a class="headerlink" href="#progress" title="Permanent link">&para;</a></h2>
 <p>Programs can report what they are doing while they run (qcopt: one event per step).
 Pass a callable to see it:</p>
-<div class="language-python highlight"><pre><span></span><code><span class="k">def</span><span class="w"> </span><span class="nf">show</span><span class="p">(</span><span class="n">event</span><span class="p">):</span>  <span class="c1"># {&quot;event&quot;: &quot;step&quot;, &quot;step&quot;: 12, &quot;energy&quot;: -76.4, &quot;path&quot;: [&quot;qcopt&quot;]}</span>
-    <span class="nb">print</span><span class="p">(</span><span class="n">event</span><span class="p">[</span><span class="s2">&quot;path&quot;</span><span class="p">],</span> <span class="n">event</span><span class="p">)</span>
+<div class="language-python highlight"><pre><span></span><code><span class="k">def</span><span class="w"> </span><span class="nf">show</span><span class="p">(</span><span class="n">event</span><span class="p">):</span>  <span class="c1"># {"event": "step", "step": 12, "energy": -76.4, "path": ["qcopt"]}</span>
+    <span class="nb">print</span><span class="p">(</span><span class="n">event</span><span class="p">[</span><span class="s2">"path"</span><span class="p">],</span> <span class="n">event</span><span class="p">)</span>
 
 <span class="n">qccompute</span><span class="o">.</span><span class="n">compute</span><span class="p">(</span><span class="n">inp</span><span class="p">,</span> <span class="n">progress</span><span class="o">=</span><span class="n">show</span><span class="p">)</span>
 </code></pre></div>
@@ -1280,7 +1446,7 @@ list's inputs apart, submit each with its own callable.</p>
 <span class="n">qccompute</span><span class="o">.</span><span class="n">stop</span><span class="p">(</span><span class="n">future</span><span class="p">)</span>  <span class="c1"># the program sees ctx.stop_requested() and ends there</span>
 <span class="k">try</span><span class="p">:</span>
     <span class="n">future</span><span class="o">.</span><span class="n">result</span><span class="p">()</span>
-<span class="k">except</span> <span class="n">qcdata</span><span class="o">.</span><span class="n">ProgramError</span> <span class="k">as</span> <span class="n">e</span><span class="p">:</span>  <span class="c1"># kind &quot;stopped&quot;, with the frames reached so far</span>
+<span class="k">except</span> <span class="n">qcdata</span><span class="o">.</span><span class="n">ProgramError</span> <span class="k">as</span> <span class="n">e</span><span class="p">:</span>  <span class="c1"># kind "stopped", with the frames reached so far</span>
     <span class="n">frames</span> <span class="o">=</span> <span class="n">e</span><span class="o">.</span><span class="n">output</span><span class="o">.</span><span class="n">results</span><span class="o">.</span><span class="n">frames</span>
 </code></pre></div>
 <p>A stopped output is never stored. <code>future.cancel()</code> instead ends the calculation and
@@ -1290,19 +1456,19 @@ discards it.</p>
 <code>capabilities()</code>, the JSON Schema of its settings and of its record, <code>plan(inp)</code> (a dry
 run that validates and resolves every <code>"auto"</code>) and <code>compute(inp, ctx=None)</code>. Programs
 register an instance under the <code>qccompute.programs</code> entry points:</p>
-<div class="language-toml highlight"><pre><span></span><code><span class="k">[project.entry-points.</span><span class="s2">&quot;qccompute.programs&quot;</span><span class="k">]</span>
-<span class="n">myprogram</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s2">&quot;mypackage.qc:program&quot;</span>
+<div class="language-toml highlight"><pre><span></span><code><span class="k">[project.entry-points.</span><span class="s2">"qccompute.programs"</span><span class="k">]</span>
+<span class="n">myprogram</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s2">"mypackage.qc:program"</span>
 </code></pre></div>
 <p>The protocol is structural, so a program without subprograms imports only qcdata. A
 program with subprograms runs them through <code>ctx.compute</code> and <code>ctx.session</code>; called
 directly (<code>ctx is None</code>), it returns <code>qccompute.compute(inp)</code>. See
 <a href="api/program/">Programs and sessions</a> and <a href="design/program-interface/">the program interface</a>.</p>
 <p>For models and scripts, <code>FunctionProgram</code> makes a program of plain functions:</p>
-<div class="language-python highlight"><pre><span></span><code><span class="sd">&quot;&quot;&quot;Make a program of two Python functions and run it like any other program.</span>
+<div class="language-python highlight"><pre><span></span><code><span class="sd">"""Make a program of two Python functions and run it like any other program.</span>
 
 <span class="sd">A Morse potential between two atoms: the smallest complete program. The runner gives</span>
 <span class="sd">it lists, sessions and the store, exactly as any other program.</span>
-<span class="sd">&quot;&quot;&quot;</span>
+<span class="sd">"""</span>
 
 <span class="kn">import</span><span class="w"> </span><span class="nn">numpy</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="nn">np</span>
 <span class="kn">from</span><span class="w"> </span><span class="nn">qcdata</span><span class="w"> </span><span class="kn">import</span> <span class="n">CalcType</span><span class="p">,</span> <span class="n">ProgramInput</span><span class="p">,</span> <span class="n">Structure</span>
@@ -1314,7 +1480,7 @@ directly (<code>ctx is None</code>), it returns <code>qccompute.compute(inp)</co
 
 
 <span class="k">def</span><span class="w"> </span><span class="nf">morse</span><span class="p">(</span><span class="n">x</span><span class="p">:</span> <span class="n">np</span><span class="o">.</span><span class="n">ndarray</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">float</span><span class="p">,</span> <span class="n">np</span><span class="o">.</span><span class="n">ndarray</span><span class="p">]:</span>
-<span class="w">    </span><span class="sd">&quot;&quot;&quot;Energy (Eh) and gradient (Eh/bohr) of a Morse bond at positions x (bohr).&quot;&quot;&quot;</span>
+<span class="w">    </span><span class="sd">"""Energy (Eh) and gradient (Eh/bohr) of a Morse bond at positions x (bohr)."""</span>
     <span class="n">d</span> <span class="o">=</span> <span class="n">x</span><span class="p">[</span><span class="mi">1</span><span class="p">]</span> <span class="o">-</span> <span class="n">x</span><span class="p">[</span><span class="mi">0</span><span class="p">]</span>
     <span class="n">r</span> <span class="o">=</span> <span class="nb">float</span><span class="p">(</span><span class="n">np</span><span class="o">.</span><span class="n">linalg</span><span class="o">.</span><span class="n">norm</span><span class="p">(</span><span class="n">d</span><span class="p">))</span>
     <span class="n">e</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">exp</span><span class="p">(</span><span class="o">-</span><span class="n">A</span> <span class="o">*</span> <span class="p">(</span><span class="n">r</span> <span class="o">-</span> <span class="n">R0</span><span class="p">))</span>
@@ -1322,12 +1488,12 @@ directly (<code>ctx is None</code>), it returns <code>qccompute.compute(inp)</co
     <span class="k">return</span> <span class="n">D</span> <span class="o">*</span> <span class="p">(</span><span class="mi">1</span> <span class="o">-</span> <span class="n">e</span><span class="p">)</span> <span class="o">**</span> <span class="mi">2</span><span class="p">,</span> <span class="n">np</span><span class="o">.</span><span class="n">array</span><span class="p">([</span><span class="o">-</span><span class="n">de_dr</span> <span class="o">*</span> <span class="n">d</span> <span class="o">/</span> <span class="n">r</span><span class="p">,</span> <span class="n">de_dr</span> <span class="o">*</span> <span class="n">d</span> <span class="o">/</span> <span class="n">r</span><span class="p">])</span>
 
 
-<span class="n">qccompute</span><span class="o">.</span><span class="n">register_program</span><span class="p">(</span><span class="n">FunctionProgram</span><span class="p">(</span><span class="s2">&quot;morse&quot;</span><span class="p">,</span> <span class="n">morse</span><span class="p">))</span>
+<span class="n">qccompute</span><span class="o">.</span><span class="n">register_program</span><span class="p">(</span><span class="n">FunctionProgram</span><span class="p">(</span><span class="s2">"morse"</span><span class="p">,</span> <span class="n">morse</span><span class="p">))</span>
 
 <span class="n">h2</span> <span class="o">=</span> <span class="n">Structure</span><span class="p">(</span>
-    <span class="n">symbols</span><span class="o">=</span><span class="p">[</span><span class="s2">&quot;H&quot;</span><span class="p">,</span> <span class="s2">&quot;H&quot;</span><span class="p">],</span> <span class="n">geometry</span><span class="o">=</span><span class="n">np</span><span class="o">.</span><span class="n">array</span><span class="p">([[</span><span class="mf">0.0</span><span class="p">,</span> <span class="mf">0.0</span><span class="p">,</span> <span class="mf">0.0</span><span class="p">],</span> <span class="p">[</span><span class="mf">0.0</span><span class="p">,</span> <span class="mf">0.0</span><span class="p">,</span> <span class="mf">1.6</span><span class="p">]])</span>
+    <span class="n">symbols</span><span class="o">=</span><span class="p">[</span><span class="s2">"H"</span><span class="p">,</span> <span class="s2">"H"</span><span class="p">],</span> <span class="n">geometry</span><span class="o">=</span><span class="n">np</span><span class="o">.</span><span class="n">array</span><span class="p">([[</span><span class="mf">0.0</span><span class="p">,</span> <span class="mf">0.0</span><span class="p">,</span> <span class="mf">0.0</span><span class="p">],</span> <span class="p">[</span><span class="mf">0.0</span><span class="p">,</span> <span class="mf">0.0</span><span class="p">,</span> <span class="mf">1.6</span><span class="p">]])</span>
 <span class="p">)</span>
-<span class="n">inp</span> <span class="o">=</span> <span class="n">ProgramInput</span><span class="p">(</span><span class="n">program</span><span class="o">=</span><span class="s2">&quot;morse&quot;</span><span class="p">,</span> <span class="n">calctype</span><span class="o">=</span><span class="n">CalcType</span><span class="o">.</span><span class="n">gradient</span><span class="p">,</span> <span class="n">structure</span><span class="o">=</span><span class="n">h2</span><span class="p">)</span>
+<span class="n">inp</span> <span class="o">=</span> <span class="n">ProgramInput</span><span class="p">(</span><span class="n">program</span><span class="o">=</span><span class="s2">"morse"</span><span class="p">,</span> <span class="n">calctype</span><span class="o">=</span><span class="n">CalcType</span><span class="o">.</span><span class="n">gradient</span><span class="p">,</span> <span class="n">structure</span><span class="o">=</span><span class="n">h2</span><span class="p">)</span>
 
 <span class="n">out</span> <span class="o">=</span> <span class="n">qccompute</span><span class="o">.</span><span class="n">compute</span><span class="p">(</span><span class="n">inp</span><span class="p">)</span>
 <span class="nb">print</span><span class="p">(</span><span class="n">out</span><span class="o">.</span><span class="n">results</span><span class="o">.</span><span class="n">energy</span><span class="p">,</span> <span class="n">out</span><span class="o">.</span><span class="n">results</span><span class="o">.</span><span class="n">gradient</span><span class="p">[</span><span class="mi">1</span><span class="p">])</span>
@@ -1346,7 +1512,7 @@ directly (<code>ctx is None</code>), it returns <code>qccompute.compute(inp)</co
 <h2 id="external-programs">External programs<a class="headerlink" href="#external-programs" title="Permanent link">&para;</a></h2>
 <p><code>qccompute[qccodec]</code> installs qccodec, which registers xtb, CREST, ORCA, Psi4, TeraChem,
 DFTB+, geomeTRIC, Sella, tblite and machine-learned potentials as programs. Their keywords
-are the programs' own; each <a href="https://qccodec.docs.afh.org/programs/">program page</a>
+are the programs' own; each <a href="https://qccodec.docs.afh.org/latest/programs/">program page</a>
 explains the mapping. A program that is not on <code>PATH</code> is found with
 <code>QCCODEC_&lt;PROGRAM&gt;_EXECUTABLE</code>. A <code>qcdata.FileInput</code> (a command and its files) runs
 under qccodec's <code>files</code> program and returns every file the command wrote; see
@@ -1360,6 +1526,8 @@ programs that cannot share a process and for <code>isolation="process"</code>.</
 can come from a <code>FunctionProgram</code> you registered in your script, and they share the
 calculation's thread count. Large arrays (Hessians, wavefunctions) cross between the processes as
 <code>.npy</code> files rather than as text.</p>
+
+
 
 
 
@@ -1398,8 +1566,8 @@ calculation's thread count. Large arrays (Hessians, wavefunctions) cross between
   
   
     Made with
-    <a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
-      Material for MkDocs
+    <a href="https://zensical.org/" target="_blank" rel="noopener">
+      Zensical
     </a>
   
 </div>
@@ -1409,17 +1577,26 @@ calculation's thread count. Large arrays (Hessians, wavefunctions) cross between
 </footer>
       
     </div>
-    <div class="md-dialog" data-md-component="dialog">
+    <div class="md-dialog" data-md-component="dialog" role="status" aria-atomic="true">
       <div class="md-dialog__inner md-typeset"></div>
     </div>
     
-      <div class="md-progress" data-md-component="progress" role="progressbar"></div>
+      
+<div class="md-progress" data-md-component="progress" role="progressbar" aria-label="Loading"></div>
     
     
-    <script id="__config" type="application/json">{"base": ".", "features": ["content.tabs.link", "content.code.annotate", "content.code.copy", "announce.dismiss", "navigation.tabs", "navigation.instant", "navigation.instant.prefetch", "navigation.instant.preview", "navigation.instant.progress", "navigation.path", "navigation.sections", "navigation.top", "navigation.tracking", "search.suggest", "toc.follow"], "search": "assets/javascripts/workers/search.f8cc74c7.min.js", "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}}</script>
+    
+      
+      
+      
+      
+        
+        
+      <script id="__config" type="application/json">{"annotate":null,"base":".","features":["content.tabs.link","content.code.annotate","content.code.copy","announce.dismiss","navigation.tabs","navigation.instant","navigation.instant.prefetch","navigation.instant.preview","navigation.instant.progress","navigation.path","navigation.sections","navigation.top","navigation.tracking","search.suggest","toc.follow"],"redirect":null,"search":"./assets/javascripts/workers/search.719e0d91.min.js","tags":null,"translations":{"clipboard.copied":"Copied to clipboard","clipboard.copy":"Copy to clipboard","clipboard.error":"Could not copy to clipboard","search.result.more.one":"1 more on this page","search.result.more.other":"# more on this page","search.result.none":"No matching documents","search.result.one":"1 matching document","search.result.other":"# matching documents","search.result.placeholder":"Type to start searching","search.result.term.missing":"Missing","select.version":"Select version"},"version":{"default":"latest","provider":"mike"}}</script>
     
     
-      <script src="assets/javascripts/bundle.f1b6f286.min.js"></script>
+      <script src="./assets/javascripts/bundle.6e080b7b.min.js"></script>
+      
       
     
   </body>

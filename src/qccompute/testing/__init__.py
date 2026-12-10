@@ -8,7 +8,7 @@ place a program imports qccompute, as a test dependency)::
     def test_conforms(water):
         check_program(mychem.qc.program, [
             ProgramInput(program="mychem", calctype="gradient", structure=water,
-                         model={"method": "hf", "basis": "sto-3g"}),
+                         model={"method": "wb97x-d3bj", "basis": "def2-svp"}),
         ])
 
 It checks the contract of ``docs/design/program-interface.md`` and qcdata's

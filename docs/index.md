@@ -246,7 +246,7 @@ For models and scripts, `FunctionProgram` makes a program of plain functions:
 
 `qccompute[qccodec]` installs qccodec, which registers xtb, CREST, ORCA, Psi4, TeraChem,
 DFTB+, geomeTRIC, Sella, tblite and machine-learned potentials as programs. Their keywords
-are the programs' own; each [program page](https://qccodec.docs.afh.org/programs/)
+are the programs' own; each [program page](https://qccodec.docs.afh.org/latest/programs/)
 explains the mapping. A program that is not on `PATH` is found with
 `QCCODEC_<PROGRAM>_EXECUTABLE`. A `qcdata.FileInput` (a command and its files) runs
 under qccodec's `files` program and returns every file the command wrote; see

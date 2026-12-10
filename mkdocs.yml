@@ -1,45 +1,10 @@
+# The shared look and the version selector come from afh-docs (.afh-docs/base.yml,
+# written by `afh-docs build` and `afh-docs serve`); see
+# https://github.com/atomsforhumanity/afh-docs.
+INHERIT: .afh-docs/base.yml
 site_name: qccompute
-# The Docs workflow builds the next branch's docs with DOCS_SITE_URL set to
-# https://qccompute.docs.afh.org/next/; their pages then show a pre-release banner
-# (overrides/main.html).
+# Each version builds at its own URL (afh-docs sets DOCS_SITE_URL).
 site_url: !ENV [DOCS_SITE_URL, "https://qccompute.docs.afh.org/"]
-theme:
-  name: material
-  custom_dir: overrides
-  palette:
-    - media: "(prefers-color-scheme: light)"
-      scheme: default
-      primary: green
-      accent: amber
-      toggle:
-        icon: material/lightbulb
-        name: Switch to dark mode
-    - media: "(prefers-color-scheme: dark)"
-      scheme: slate
-      primary: green
-      accent: amber
-      toggle:
-        icon: material/lightbulb-outline
-        name: Switch to light mode
-  features:
-    - content.tabs.link
-    - content.code.annotate
-    - content.code.copy
-    - announce.dismiss
-    - navigation.tabs
-    - navigation.instant
-    - navigation.instant.prefetch
-    - navigation.instant.preview
-    - navigation.instant.progress
-    - navigation.path
-    - navigation.sections
-    - navigation.top
-    - navigation.tracking
-    - search.suggest
-    - toc.follow
-
-  icon:
-    repo: fontawesome/brands/github-alt
 
 repo_url: https://github.com/atomsforhumanity/qccompute
 edit_uri: edit/next/docs/
@@ -47,6 +12,19 @@ site_author: Colton Hicks
 plugins:
   - search
   - autorefs
+  - llmstxt:
+      full_output: llms-full.txt
+      sections:
+        Getting started:
+          - index.md
+          - migration.md
+          - threads.md
+        Programs:
+          - programs/*.md
+          - api/*.md
+          - design/*.md
+        Examples:
+          - examples/*.md
   - mkdocstrings:
       handlers:
         python:
@@ -90,11 +68,15 @@ markdown_extensions:
       pygments_lang_class: true
   - pymdownx.extra
   - pymdownx.emoji:
-      emoji_index: !!python/name:material.extensions.emoji.twemoji
-      emoji_generator: !!python/name:material.extensions.emoji.to_svg
+      emoji_index: !!python/name:zensical.extensions.emoji.twemoji
+      emoji_generator: !!python/name:zensical.extensions.emoji.to_svg
   - pymdownx.tabbed:
       alternate_style: true
   - markdown_include.include
+
+extra:
+  afh:
+    color: green
 
 watch:
   - src/qccompute
@@ -110,7 +92,7 @@ nav:
       - Programs and sessions (API): api/program.md
       - Running (API): api/runner.md
       - The program interface (design): design/program-interface.md
-      - Program pages and examples: https://qccodec.docs.afh.org/programs/
+      - Program pages and examples: https://qccodec.docs.afh.org/latest/programs/
   - Examples:
       - Overview: examples/overview.md
       - File Input: examples/file_input.md

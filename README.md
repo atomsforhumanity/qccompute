@@ -15,7 +15,7 @@ Runs quantum chemistry programs on [qcdata](https://github.com/atomsforhumanity/
 python -m pip install "qccompute[qccodec]" qcstore
 ```
 
-`qccompute` alone is the runner, for programs that implement its protocol (`pip install qccompute`); the `qccodec` extra adds external programs (xtb, ORCA, Psi4, CREST, ...) and `qcstore` is the calculation store. Coming from 0.22? See [the migration guide](https://qccompute.docs.afh.org/migration/).
+`qccompute` alone is the runner, for programs that implement its protocol (`pip install qccompute`); the `qccodec` extra adds external programs (xtb, ORCA, Psi4, CREST, ...) and `qcstore` is the calculation store. Coming from 0.22? See [the migration guide](https://qccompute.docs.afh.org/latest/migration/).
 
 ## One way to run things
 
@@ -40,7 +40,7 @@ with qccompute.session(inp) as s:            # one molecule at many geometries
 
 - **Failures raise.** A failed calculation raises `qcdata.ProgramError`; its `output` is the failed `ProgramOutput`, with partial results and logs. A list runs everything first, then raises one `qcdata.ProgramErrors` group whose `results` holds every output in order. `raise_exc=False` returns failures in place.
 - **A store, if you want one.** `compute(inputs, store=store, tags=[...])` looks each input up first and stores what it ran, with the identities of the programs that made it; a run is reused only when those are the programs that would run now.
-- **One thread count per calculation.** Its `threads` keyword, else the runner's whole count; a list shares it, and nothing ever runs more threads than its runner has. For many calculations at once, set `threads` (usually 1) on each. See [Threads](https://qccompute.docs.afh.org/threads/).
+- **One thread count per calculation.** Its `threads` keyword, else the runner's whole count; a list shares it, and nothing ever runs more threads than its runner has. For many calculations at once, set `threads` (usually 1) on each. See [Threads](https://qccompute.docs.afh.org/latest/threads/).
 - **A share of the machine.** `qccompute.compute` and `qccompute.session` belong to the default runner: every core and GPU this process may use (or `OMP_NUM_THREADS` cores). A `Runner` of your own takes a share and closes its worker processes when done:
 
 ```python

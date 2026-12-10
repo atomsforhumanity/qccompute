@@ -9,21 +9,21 @@ program. Its documentation has a page for each, explaining how a `ProgramInput` 
 onto it (keywords, solvent, parallelism, quirks), with a runnable example script for every
 calculation type:
 
-- [CREST](https://qccodec.docs.afh.org/programs/crest/)
-- [DFTB+](https://qccodec.docs.afh.org/programs/dftbplus/)
-- [geomeTRIC](https://qccodec.docs.afh.org/programs/geometric/) and
-  [Sella](https://qccodec.docs.afh.org/programs/sella/)
-- [ORCA](https://qccodec.docs.afh.org/programs/orca/)
-- [Psi4](https://qccodec.docs.afh.org/programs/psi4/)
-- [TeraChem](https://qccodec.docs.afh.org/programs/terachem/) and its
-  [servers](https://qccodec.docs.afh.org/programs/terachem-servers/)
-- [xtb](https://qccodec.docs.afh.org/programs/xtb/) and
-  [tblite](https://qccodec.docs.afh.org/programs/tblite/)
-- machine-learned potentials: [AIMNet2](https://qccodec.docs.afh.org/programs/aimnet2/),
-  [FAIR-Chem](https://qccodec.docs.afh.org/programs/fairchem/),
-  [MACE](https://qccodec.docs.afh.org/programs/mace/),
-  [Orb](https://qccodec.docs.afh.org/programs/orb/),
-  [TorchANI](https://qccodec.docs.afh.org/programs/torchani/)
+- [CREST](https://qccodec.docs.afh.org/latest/programs/crest/)
+- [DFTB+](https://qccodec.docs.afh.org/latest/programs/dftbplus/)
+- [geomeTRIC](https://qccodec.docs.afh.org/latest/programs/geometric/) and
+  [Sella](https://qccodec.docs.afh.org/latest/programs/sella/)
+- [ORCA](https://qccodec.docs.afh.org/latest/programs/orca/)
+- [Psi4](https://qccodec.docs.afh.org/latest/programs/psi4/)
+- [TeraChem](https://qccodec.docs.afh.org/latest/programs/terachem/) and its
+  [servers](https://qccodec.docs.afh.org/latest/programs/terachem-servers/)
+- [xtb](https://qccodec.docs.afh.org/latest/programs/xtb/) and
+  [tblite](https://qccodec.docs.afh.org/latest/programs/tblite/)
+- machine-learned potentials: [AIMNet2](https://qccodec.docs.afh.org/latest/programs/aimnet2/),
+  [FAIR-Chem](https://qccodec.docs.afh.org/latest/programs/fairchem/),
+  [MACE](https://qccodec.docs.afh.org/latest/programs/mace/),
+  [Orb](https://qccodec.docs.afh.org/latest/programs/orb/),
+  [TorchANI](https://qccodec.docs.afh.org/latest/programs/torchani/)
 
 An external program not on `PATH`, or shadowed by another command of the same name, is
 found with the environment variable `QCCODEC_<PROGRAM>_EXECUTABLE`.

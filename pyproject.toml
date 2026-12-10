@@ -53,18 +53,15 @@ dev = [
     "typos>=1.30",
 ]
 docs = [
-    "mkdocs>=1.6.0,<2",
-    "mkdocs-material>=9.5.31,<10",
+    "afh-docs",
     "markdown-include>=0.8.1,<0.9",
-    "pymdown-extensions~=10.9",
-    "mkdocstrings[python]>=0.25.2,<0.26",
-    "mkdocs-exclude>=1.0.2,<2",
 ]
 
 [tool.uv]
 default-groups = ["dev", "docs"]
 
 [tool.uv.sources]
+afh-docs = { git = "https://github.com/atomsforhumanity/afh-docs", tag = "v0.1.0" }
 qccompute = { workspace = true }
 
 [build-system]
